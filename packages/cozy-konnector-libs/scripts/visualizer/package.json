@@ -11,7 +11,7 @@
     "serve:watch": "nodemon -w '../../src' -x 'yarn serve'"
   },
   "dependencies": {
-    "cors": "2.8.5",
+    "cors": "2.8.6",
     "express": "4.20.0",
     "parcel": "1.12.4"
   }
